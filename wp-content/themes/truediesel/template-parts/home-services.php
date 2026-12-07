@@ -27,6 +27,12 @@ $td_systems = td_get_service_systems();
                                 <?php esc_html_e( 'Systems we diagnose and service', 'truediesel' ); ?>
                         </h2>
                 </header>
+<p style="margin-top:20px;">
+    <a class="button button--primary" href="<?php echo esc_url( get_permalink( 6 ) ); ?>">
+        <?php esc_html_e( 'View All Services', 'truediesel' ); ?>
+    </a>
+</p>
+
 
                 <div class="home-services__grid">
                         <?php foreach ( $td_systems as $td_system ) : ?>

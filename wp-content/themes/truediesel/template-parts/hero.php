@@ -116,7 +116,11 @@ defined( 'ABSPATH' ) || exit;
                                         <?php esc_html_e( 'Book a service', 'truediesel' ); ?>
                                 </a>
 
-                                <a class="button button--ghost" href="#explorer">
+                                <a class="button button--ghost" href="<?php echo esc_url( get_permalink( 6 ) ); ?>">
+    <?php esc_html_e( 'Explore Our Services', 'truediesel' ); ?>
+</a>
+
+<a class="button button--ghost" href="#explorer">
                                         <?php esc_html_e( 'Explore truck systems', 'truediesel' ); ?>
                                 </a>
 
